@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Derecho.ERP - Sistema de Gestión para Despachos</title>
+    
+    <!-- Theme script - runs before React loads to prevent flash -->
+    <script>
+      (function() {
+        try {
+          const theme = localStorage.getItem('derecho-theme') || 'system';
+          let resolvedTheme = theme;
+          
+          if (theme === 'system') {
+            resolvedTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          }
+          
+          document.documentElement.classList.add(resolvedTheme);
+        } catch (e) {
+          // Fallback to light theme if localStorage is not available
+          document.documentElement.classList.add('light');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-CxeImXPL.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D4zSxgtq.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

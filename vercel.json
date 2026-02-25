@@ -1,0 +1,7 @@
+{
+  "buildCommand": "./node_modules/.bin/vite build",
+  "installCommand": "npm install",
+  "framework": null,
+  "outputDirectory": "dist",
+  "trailingSlash": true
+}
